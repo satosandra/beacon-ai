@@ -1,5 +1,5 @@
-import type { PageContext } from '@beacon/shared'
-import { runChatAgent } from '../../../lib/agent'
+import type { PageContext } from '@beacon/shared';
+import { runChatAgent } from '../../../lib/agent';
 
 interface ChatRequest {
   userMessage: string
